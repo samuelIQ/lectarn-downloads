@@ -7,7 +7,12 @@ Windows | macOS | Android
 lectarn-licenses.nothyp.workers.dev
 
 Lectarn Mobile Apps
-<img width="720" height="1600" alt="1000453176" src="https://github.com/user-attachments/assets/e0668b51-fbb6-4670-9b8c-c03abc9ac1db" />
-<img width="720" height="1545" alt="1000453178" src="https://github.com/user-attachments/assets/8be2f813-24d8-4763-ab09-d0c3ccb324c7" />
-<img width="720" height="1541" alt="1000453177" src="https://github.com/user-attachments/assets/ad4fee59-c526-4848-ac13-638528816674" />
-<img width="720" height="1600" alt="1000453174" src="https://github.com/user-attachments/assets/e4c69283-58da-43ae-b63a-1205b23107f3" />
+<img width="720" height="1600" alt="1000455196" src="https://github.com/user-attachments/assets/e04f6bd0-eba2-4d92-ba95-20b8ba92cd03" />
+<img width="720" height="1600" alt="1000455199" src="https://github.com/user-attachments/assets/8c55ed6b-0ed3-4e67-a438-a84f9bee6cc9" />
+<img width="720" height="1600" alt="1000455197" src="https://github.com/user-attachments/assets/7a9cfc20-31ac-4e9d-8db6-9e623b365818" />
+<img width="720" height="720" alt="1000455201" src="https://github.com/user-attachments/assets/7dae8c5c-0c9f-418c-a020-b3d7125f333a" />
+
+Desktop Screenshot 
+<img width="719" height="365" alt="1000455204" src="https://github.com/user-attachments/assets/537a4b69-9891-4d11-b1f7-d4eb077d68e1" />
+<img width="720" height="559" alt="1000455202" src="https://github.com/user-attachments/assets/fe44a5f2-ad00-4eaf-9429-a96b18b1dedd" />
+<img width="720" height="368" alt="1000455203" src="https://github.com/user-attachments/assets/0242dd4a-bfac-411f-b441-1605e1c330c1" />
